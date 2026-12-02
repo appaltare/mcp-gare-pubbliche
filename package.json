@@ -1,0 +1,19 @@
+{
+  "name": "mcp-gare-pubbliche",
+  "version": "1.0.0",
+  "description": "Server MCP per cercare le gare d'appalto pubbliche aperte in Italia e i CIG da Claude, ChatGPT, Cursor e altri assistenti AI (dati: Bollettino gare di Appaltare)",
+  "type": "module",
+  "bin": { "mcp-gare-pubbliche": "index.js" },
+  "main": "index.js",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "model-context-protocol", "gare", "appalti", "appalti-pubblici", "italia", "cig", "anac", "claude", "chatgpt"],
+  "homepage": "https://gare.appaltare.com",
+  "repository": { "type": "git", "url": "https://github.com/appaltare/mcp-gare-pubbliche.git" },
+  "license": "MIT",
+  "author": "Appaltare.com",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  }
+}
